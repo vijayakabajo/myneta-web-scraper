@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyNeta crawler</title>
+  <link rel="icon" id="favicon" href="data:,">
+  <link rel="stylesheet" href="/static/css/theme.css">
+  <link rel="stylesheet" href="/static/css/layout.css">
+  <link rel="stylesheet" href="/static/css/components.css">
+</head>
+<body>
+  <svg hidden aria-hidden="true">
+    <symbol id="i-running" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></symbol>
+    <symbol id="i-paused" viewBox="0 0 16 16"><path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"/></symbol>
+    <symbol id="i-done" viewBox="0 0 16 16"><path d="M2.5 8.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-queued" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.8V8l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-idle" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 16 16"><path d="M8 2l6.5 11.5h-13z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 6.5v3.2M8 11.2v1.2" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-top" viewBox="0 0 16 16"><path d="M3 2.8h10M8 14V6M4.5 9L8 5.5 11.5 9" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-next" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  </svg>
+
+  <a class="skip" href="#library">Skip to all sections</a>
+
+  <header class="top">
+    <h1 class="brand"><span aria-hidden="true" class="mark"></span>MyNeta crawler</h1>
+    <div id="mini" class="mini" hidden></div>
+    <dl id="vitals" class="vitals"></dl>
+  </header>
+
+  <p id="banner" class="banner" role="alert" hidden></p>
+
+  <main>
+    <section id="now" class="panel now" aria-label="What is running now"></section>
+    <section id="queue" class="panel queue" aria-labelledby="queue-title"></section>
+    <section id="library" class="panel library" aria-label="All sections" tabindex="-1"></section>
+    <section id="activity" class="panel activity" aria-labelledby="activity-title"></section>
+  </main>
+
+  <dialog id="drawer" class="drawer" aria-labelledby="drawer-title"></dialog>
+  <dialog id="confirm" class="confirm" aria-labelledby="confirm-title"></dialog>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <noscript><p class="banner">This page needs JavaScript.</p></noscript>
+  <script type="module" src="/static/js/main.js"></script>
+</body>
+</html>

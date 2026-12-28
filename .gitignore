@@ -1,0 +1,8 @@
+.venv/
+.env
+logs/
+__pycache__/
+.pytest_cache/
+
+# Pages saved from myneta.info: ADR data, not for redistribution
+tests/fixtures/
